@@ -1,0 +1,39 @@
+{
+  "name": "BMSBossRuns",
+  "repo": "BMSBossRuns",
+  "version": "1.4.0",
+  "live": true,
+  "artifact": "artifacts/BMSBossRuns-1.0.0.jar",
+  "sha256": "d4a7f7aea8010b0048296c35bc6927c9334ea6abfe471f86acbbd576583e24ec",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/bossruns/BMSBossRuns",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\entry_key_fix_20261126\\BMSBossRuns.java",
+      "sha256": "dde2c0d9e02258814fe4baf5d725407516648ed54a512c562a8556bb5fd6cc90",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\boss_team_respawn_20261125\\BMSBossRuns.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\ignevar_reconnect_20261103\\BMSBossRuns.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\boss_run_flow_20261103\\BMSBossRuns.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\boss_dungeons_20261103\\BMSBossRuns.java"
+      ]
+    },
+    {
+      "class": "bms/bossruns/RunState",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\boss_team_respawn_20261125\\RunState.java",
+      "sha256": "8eced98b2cf07294500a993a124cc4610ac411a3079ae7ca11bbb403d694fb66",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\ignevar_reconnect_20261103\\RunState.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\boss_run_flow_20261103\\RunState.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\encounter-resource-packs-20261201\\BMSBossRuns-1.0.0.jar",
+    "G:\\CodexWork\\fertilizers-forge-20261126\\BMSBossRuns-1.0.0.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\entry_key_fix_20261126\\after\\plugins\\BMSBossRuns-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

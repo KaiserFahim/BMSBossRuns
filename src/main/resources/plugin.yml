@@ -1,0 +1,15 @@
+name: BMSBossRuns
+version: 1.4.0
+main: bms.bossruns.BMSBossRuns
+api-version: '26.2'
+depend:
+- MythicDungeons
+- MythicMobs
+commands:
+  bossrun:
+    aliases:
+    - bossruns
+    description: Private BMS boss challenges
+permissions:
+  bmsbossruns.admin:
+    default: op

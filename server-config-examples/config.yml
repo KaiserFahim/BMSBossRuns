@@ -1,0 +1,93 @@
+spawn_delay_seconds: 5
+collection_seconds: 300
+completion_rewards:
+  items:
+  - DIAMOND 2
+  - EMERALD 4
+  experience: 100
+bosses:
+  soul_knight:
+    name: Soul Knight
+    mob: toro_knight_horse
+    boss_phases:
+    - toro_knight_horse
+    - toro_knight
+    final_phases:
+    - toro_knight
+    key_ingredient: SOUL_LANTERN
+    boss_spawn:
+    - 1000.5
+    - 150
+    - -986.5
+    arena_template: soul_knight
+  mega_warden:
+    name: Mega Warden
+    mob: mega_warden
+    boss_phases:
+    - mega_warden
+    final_phases:
+    - mega_warden
+    key_ingredient: ECHO_SHARD
+    boss_spawn:
+    - 1000.5
+    - 154
+    - 1012.5
+    arena_template: fallen_devastator
+  herobrine:
+    name: Herobrine
+    mob: herobrine
+    boss_phases:
+    - herobrine
+    final_phases:
+    - herobrine
+    key_ingredient: CRYING_OBSIDIAN
+    boss_spawn:
+    - 1000.5
+    - 154
+    - 1012.5
+    arena_template: fallen_devastator
+  toro_wither:
+    name: Toro Wither
+    mob: toro_wither
+    boss_phases:
+    - toro_wither
+    - toro_wither_terror
+    final_phases:
+    - toro_wither_terror
+    key_ingredient: WITHER_SKELETON_SKULL
+    boss_spawn:
+    - -998.5
+    - 151
+    - 1012.5
+    arena_template: toro_wither
+  fallen_devastator:
+    name: Fallen Devastator
+    mob: ravagerfallen
+    boss_phases:
+    - ravagerfallen
+    final_phases:
+    - ravagerfallen
+    key_ingredient: NETHERITE_SCRAP
+    boss_spawn:
+    - 1000.5
+    - 154
+    - 1012.5
+    arena_template: fallen_devastator
+  celestial_thunderlord:
+    name: Celestial Thunderlord
+    mob: Celestial_Thunderlord
+    boss_phases:
+    - Celestial_Thunderlord
+    final_phases:
+    - Celestial_Thunderlord
+    key_ingredient: NETHER_STAR
+    boss_spawn:
+    - -998.5
+    - 151.0
+    - 1012.5
+    arena_template: toro_wither
+team_lives: 4
+time_limit_seconds: 1200
+failure_exit_seconds: 180
+exit_portal_mob: BMS_BossRun_Exit
+loot_chest_mob: BMS_BossRun_LootChest
